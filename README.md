@@ -1,4 +1,5 @@
 # AgentH
+
 ![Banner](banner.jpg)
 
 **Autonomous AI agents on Hedera** enabling decentralized travel booking and insurance quotes through multi-agent coordination.
@@ -7,7 +8,7 @@
 
 ## Overview
 
-**AgentH** demonstrates autonomous-to-autonomous (A2A) communication, where specialized AI agents act as independent economic participants:
+**AgentH** demonstrates autonomous to autonomous (A2A) communication, where specialized AI agents act as independent economic participants:
 
 - **Decentralized Travel Booking** — Hotel search and reservation through agent coordination
 - **On-Chain Insurance Quotes** — Travel insurance pricing via specialized agents
@@ -20,42 +21,48 @@
 ## Screenshots
 
 ![Insurance Booking Chat](ss1.jpg)
-*Natural language insurance quote request and AI agent response*
+_Natural language insurance quote request and AI agent response_
 
 ![Hotel Booking - Search Results](ss2.jpeg)
-*Hotel agent presenting available options with pricing and details*
+_Hotel agent presenting available options with pricing and details_
 
 ![Hotel Booking - Selection](ss3.jpeg)
-*Continuing hotel booking flow with agent recommendations*
+_Continuing hotel booking flow with agent recommendations_
 
 ![HashScan Transaction](ss4.jpeg)
-*Completed hotel booking verified on Hedera HashScan explorer*
+_Completed hotel booking verified on Hedera HashScan explorer_
 
 ---
 
 ## Key Features
 
 ### Multi-Agent Coordination
+
 Ask your agent in plain English:
+
 - "Find me a hotel in Paris for next weekend under $200/night"
 - "Get travel insurance quotes for my Tokyo trip"
 - "Compare hotel options and recommend the best value"
 - Agents coordinate over Hedera Topics, creating verifiable decision trails
 
 ### On-Chain Service Execution
+
 - **Decentralized Booking** — No centralized server; agents coordinate directly
 - **Immutable Agreements** — All negotiations recorded on HCS
 - **Transparent Pricing** — Every quote visible on-chain
 - **HashScan Verification** — All transactions viewable on Hedera's explorer
 
 ### Built on Hedera Agent Kit
+
 Powered by **Hedera AI Agent Kit** and **ElizaOS framework**:
+
 - **LangChain Integration** — Natural language understanding via Groq/Ollama LLMs
 - **Hedera JavaScript SDK** — Direct network interaction
 - **WebSocket API** — Real-time bidirectional communication
 - **Agent Runtime** — Autonomous decision-making and task delegation
 
 ### Framework Integrations
+
 - **LangChain** — Build conversational AI agents
 - **ElizaOS** — Agent orchestration framework
 - **Model Context Protocol (MCP)** — Connect AI models to Hedera services
@@ -65,27 +72,30 @@ Powered by **Hedera AI Agent Kit** and **ElizaOS framework**:
 ## Technical Stack
 
 **Backend:**
+
 - Node.js + Express
 - ElizaOS agent orchestration
 - Hedera AI Agent Kit
 - WebSocket server
 
 **Frontend:**
+
 - WebSocket client
 - HTML/CSS for UI
 
 **AI Layer:**
+
 - LangChain for reasoning
 - Groq LLM
 - Intent recognition
 
 **Blockchain:**
+
 - Hedera Consensus Service (HCS)
 - Hedera JavaScript SDK
 - HashScan integration
 
 ---
-
 
 ## Get Started
 
@@ -106,7 +116,9 @@ This project uses environment variables to securely manage your Hedera account c
     HEDERA_ACCOUNT_ID="YOUR_ACCOUNT_ID"
     HEDERA_PRIVATE_KEY="YOUR_PRIVATE_KEY"
     ```
-    *Example format:*
+
+    _Example format:_
+
     ```bash
     # HEDERA_ACCOUNT_ID="0.0.xxxxxxx"
     # HEDERA_PRIVATE_KEY="0xXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
@@ -162,8 +174,11 @@ HOTEL_PRIVATE_KEY="XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 INSURANCE_ACCOUNT_ID="0.0.xxxxxxx"
 INSURANCE_PRIVATE_KEY="XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
 ```
+
 ---
+
 <div align="center">
 
 Built with ♥ at **ETHOnline 2025**
+
 </div>
